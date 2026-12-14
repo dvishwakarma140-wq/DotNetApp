@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      SOLUTION_FILE: ./src/MyApp.slnx
+      SOLUTION_FILE: ./MyApp.slnx
 
     steps:
       - name: Checkout repository
