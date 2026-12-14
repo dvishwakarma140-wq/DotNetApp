@@ -33,7 +33,7 @@ jobs:
         run: dotnet --info
 
       - name: Restore dependencies
-        run: dotnet restore ./MyApp.sln
+        run: dotnet restore ./src/MyApplication.sln
 
       - name: Build solution
         run: >
