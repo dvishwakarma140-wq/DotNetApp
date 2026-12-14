@@ -1,2 +1,7 @@
 <Solution>
+  <Project Path="src/DotNetApp.Api/DotNetApp.Api.csproj" />
+  <Project Path="src/DotNetApp.Application/DotNetApp.Application.csproj" />
+  <Project Path="src/DotNetApp.Domain/DotNetApp.Domain.csproj" />
+  <Project Path="src/DotNetApp.Infrastructure/DotNetApp.Infrastructure.csproj" />
+  <Project Path="tests/DotNetApp.Application.Tests/DotNetApp.Application.Tests.csproj" />
 </Solution>
